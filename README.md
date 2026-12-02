@@ -14,6 +14,7 @@ The templates are commercial products: the source code comes with a licence, so 
 | [CRM dashboard](https://crm-demo.lutfilabs.com) | Pipeline, tasks, invoices, reports and roles |
 | [Business website](https://business-demo.lutfilabs.com) | Multi-page site, four industry looks, Lighthouse 100 |
 | [Boarding house manager](https://kos-demo.lutfilabs.com) | Rooms, tenants, billing and profit/loss, PHP running in the browser |
+| [Point of sale](https://kasir-demo.lutfilabs.com) | Offline cashier for small shops: barcodes, receipts, stock and profit |
 | [WhatsApp bookkeeping](https://keuangan.lutfilabs.com/demo) | Record money by chatting to a bot, get web reports |
 
 **Stack I use most:** TypeScript, Node.js, React, Next.js, Hono, NestJS, PHP, PostgreSQL, MySQL, SQLite, Redis, Cloudflare Workers, Supabase, Docker.
